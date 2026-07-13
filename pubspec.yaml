@@ -1,0 +1,27 @@
+name: creator_ai
+description: An AI-powered short-video creation studio for generating, editing, and exporting vertical videos for social media platforms.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  go_router: ^14.6.2
+  flutter_riverpod: ^2.6.1
+  google_fonts: ^6.2.1
+  shimmer: ^3.0.0
+  animated_text_kit: ^4.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
